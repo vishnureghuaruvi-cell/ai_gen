@@ -1,0 +1,7 @@
+client_secret.json
+token.json
+auth_url.txt
+.auth_pending.json
+__pycache__/
+source/cache/
+*.mp4
