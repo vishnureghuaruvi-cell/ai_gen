@@ -1,0 +1,228 @@
+{
+  "series": "Road to Doomsday",
+  "movie": "Avengers: Doomsday",
+  "release_date": "2026-12-18",
+  "scene_style": "cinematic film still, dramatic lighting, dark teal and emerald color grade, volumetric haze, highly detailed, 35mm, epic scale",
+  "scene_negative": "text, letters, words, caption, watermark, logo, signature, real person, celebrity, famous person, superhero logo, cartoon, low quality, blurry, deformed",
+  "channel_tagline": "Fan-made explainer series. Not affiliated with Marvel Studios or Disney.",
+  "voice": "en-US-AndrewNeural",
+  "host_prompt": "studio portrait photo of a friendly 30 year old man, YouTube presenter, looking straight at the camera, head and shoulders, mouth closed, neutral expression, dark green studio background, soft key light, sharp focus, 85mm",
+  "episodes": [
+    {
+      "id": "01",
+      "slug": "who-is-doom",
+      "title": "Who Is Doctor Doom?",
+      "angle": "Doctor Doom's comics origin, powers, Latveria, his rivalry with Reed Richards, and why he is Marvel's greatest villain. For viewers who only know the MCU.",
+      "keywords": [
+        "doctor doom",
+        "who is doctor doom",
+        "doctor doom explained",
+        "doctor doom origin"
+      ],
+      "ig_tags": [
+        "#DoctorDoom",
+        "#RobertDowneyJr"
+      ]
+    },
+    {
+      "id": "02",
+      "slug": "mcu-recap",
+      "title": "Everything You Need to Know Before Avengers: Doomsday",
+      "angle": "A fast recap of the Multiverse Saga so far: the multiverse, Kang, the Incursions, and which movies and shows lead into Doomsday.",
+      "keywords": [
+        "avengers doomsday recap",
+        "what to know before avengers doomsday",
+        "mcu recap"
+      ],
+      "ig_tags": [
+        "#Multiverse",
+        "#MarvelRecap"
+      ]
+    },
+    {
+      "id": "03",
+      "slug": "confirmed-cast",
+      "title": "Every Confirmed Character in Avengers: Doomsday",
+      "angle": "Officially confirmed cast and characters, and where each one was last seen in the MCU or in Fox X-Men films.",
+      "keywords": [
+        "avengers doomsday cast",
+        "avengers doomsday characters",
+        "doomsday cast explained"
+      ],
+      "ig_tags": [
+        "#RobertDowneyJr",
+        "#XMen"
+      ]
+    },
+    {
+      "id": "04",
+      "slug": "how-we-got-here",
+      "title": "How Fantastic Four and Thunderbolts* Lead Into Doomsday",
+      "angle": "The endings and post-credits scenes of The Fantastic Four: First Steps and Thunderbolts*, and what they set up for Doomsday.",
+      "keywords": [
+        "fantastic four post credit scene explained",
+        "thunderbolts ending explained",
+        "avengers doomsday setup"
+      ],
+      "ig_tags": [
+        "#FantasticFour",
+        "#Thunderbolts"
+      ]
+    },
+    {
+      "id": "05",
+      "slug": "trailer-breakdown",
+      "title": "Avengers: Doomsday Trailer Breakdown",
+      "angle": "Shot-by-shot breakdown of the official trailers and teasers: details people missed and what they suggest. Only describe what is officially released.",
+      "keywords": [
+        "avengers doomsday trailer breakdown",
+        "avengers doomsday trailer",
+        "doomsday trailer details"
+      ],
+      "ig_tags": [
+        "#AvengersDoomsdayTrailer",
+        "#DoctorDoom"
+      ]
+    },
+    {
+      "id": "06",
+      "slug": "fan-theories",
+      "title": "Top 5 Avengers: Doomsday Fan Theories",
+      "angle": "The five most popular fan theories, each clearly labelled as a theory, with the evidence fans point to.",
+      "keywords": [
+        "avengers doomsday theories",
+        "avengers doomsday fan theory",
+        "doomsday predictions"
+      ],
+      "ig_tags": [
+        "#FanTheory",
+        "#DoctorDoom"
+      ]
+    },
+    {
+      "id": "07",
+      "slug": "multiverse-timeline",
+      "title": "The Multiverse Saga in 60 Seconds",
+      "short_only": true,
+      "angle": "Rapid-fire timeline of the Multiverse Saga releases leading to Doomsday, in release order.",
+      "keywords": [
+        "mcu timeline",
+        "multiverse saga timeline",
+        "mcu in order"
+      ],
+      "ig_tags": [
+        "#Multiverse",
+        "#MarvelTimeline"
+      ]
+    },
+    {
+      "id": "08",
+      "slug": "predictions",
+      "title": "Avengers: Doomsday Predictions: Who Dies, Who Returns?",
+      "angle": "Our predictions, clearly labelled as opinion, based on confirmed facts. End by asking viewers for their predictions in the comments.",
+      "keywords": [
+        "avengers doomsday predictions",
+        "who dies in avengers doomsday",
+        "avengers doomsday who returns"
+      ],
+      "ig_tags": [
+        "#MarvelPredictions",
+        "#DoctorDoom"
+      ]
+    },
+    {
+      "id": "09",
+      "slug": "watch-before",
+      "title": "Watch These 5 Before Avengers: Doomsday",
+      "short_only": true,
+      "angle": "The five most important movies or shows to watch before Doomsday and one sentence on why each matters.",
+      "keywords": [
+        "what to watch before avengers doomsday",
+        "movies to watch before doomsday"
+      ],
+      "ig_tags": [
+        "#MarvelMovies",
+        "#WhatToWatch"
+      ]
+    },
+    {
+      "id": "10",
+      "slug": "ending-explained",
+      "title": "Avengers: Doomsday Ending Explained",
+      "spoilers": true,
+      "after_release": true,
+      "angle": "SPOILERS. The ending and post-credits scenes explained, and what they mean for Avengers: Secret Wars.",
+      "keywords": [
+        "avengers doomsday ending explained",
+        "avengers doomsday post credit scene",
+        "doomsday ending"
+      ],
+      "ig_tags": [
+        "#DoctorDoom",
+        "#SecretWars"
+      ]
+    },
+    {
+      "id": "11",
+      "slug": "secret-wars-explained",
+      "title": "Secret Wars and Incursions Explained",
+      "angle": "The 2015 Secret Wars comic, what incursions are, Battleworld, and how the MCU has been setting this up since Multiverse of Madness.",
+      "keywords": [
+        "secret wars explained",
+        "incursions explained",
+        "battleworld explained",
+        "avengers secret wars"
+      ],
+      "ig_tags": [
+        "#SecretWars",
+        "#Battleworld"
+      ]
+    },
+    {
+      "id": "12",
+      "slug": "kang-to-doom",
+      "title": "From Kang to Doom: Why Marvel Changed Its Villain",
+      "angle": "How the Multiverse Saga was built around Kang, why Marvel dropped Jonathan Majors, and how The Kang Dynasty became Avengers: Doomsday.",
+      "keywords": [
+        "why marvel replaced kang",
+        "kang dynasty cancelled",
+        "avengers doomsday kang",
+        "kang to doctor doom"
+      ],
+      "ig_tags": [
+        "#Kang",
+        "#DoctorDoom"
+      ]
+    },
+    {
+      "id": "13",
+      "slug": "x-men-return",
+      "title": "The X-Men Are Back: Every Mutant in Avengers: Doomsday",
+      "angle": "The Fox X-Men actors returning in Doomsday, where we last saw each of them, and how mutants have been entering the MCU.",
+      "keywords": [
+        "x-men avengers doomsday",
+        "avengers doomsday x-men cast",
+        "patrick stewart avengers doomsday"
+      ],
+      "ig_tags": [
+        "#XMen",
+        "#Magneto"
+      ]
+    },
+    {
+      "id": "14",
+      "slug": "steve-rogers-returns",
+      "title": "Why Steve Rogers Is Back in Avengers: Doomsday",
+      "angle": "Steve Rogers' ending in Endgame, Chris Evans' return in the trailers, and the theories about what his story means.",
+      "keywords": [
+        "steve rogers avengers doomsday",
+        "chris evans avengers doomsday",
+        "captain america returns doomsday"
+      ],
+      "ig_tags": [
+        "#CaptainAmerica",
+        "#SteveRogers"
+      ]
+    }
+  ]
+}

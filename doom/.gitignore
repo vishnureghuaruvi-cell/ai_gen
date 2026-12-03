@@ -1,0 +1,10 @@
+.venv/
+output/
+__pycache__/
+client_secret.json
+token.json
+.env
+.auth_pending.json
+auth_url.txt
+instagram_token.json
+.bin/

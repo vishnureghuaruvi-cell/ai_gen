@@ -1,0 +1,8 @@
+.venv/
+output/
+client_secret.json
+token.json
+__pycache__/
+.env
+auth_url.txt
+.auth_pending.json

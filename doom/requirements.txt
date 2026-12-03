@@ -1,0 +1,6 @@
+pillow
+edge-tts
+anthropic
+imageio-ffmpeg
+kaggle
+six

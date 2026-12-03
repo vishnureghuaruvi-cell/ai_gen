@@ -1,0 +1,987 @@
+{
+ "name": "യാത്രക്കൂട്ടം",
+ "name_en": "The Travel Buddies",
+ "created": "2026-12-03",
+ "request": {
+  "episodes": 5,
+  "characters": 6,
+  "weather": "mixed",
+  "time": "mixed",
+  "place": "home",
+  "theme": "traveling with friends",
+  "prompt": "traveling with friends"
+ },
+ "characters": [
+  {
+   "name": "അമ്മു",
+   "name_en": "Ammu",
+   "species": "human",
+   "personality": "Cheerful and a little bossy. She loves making plans and lists for every trip.",
+   "talent": "Remembering things and drawing pictures of every place they visit",
+   "look": {
+    "age": "child",
+    "gender": "female",
+    "skin": "wheat",
+    "hair": "plait",
+    "hair_color": "black",
+    "outfit": "pavada",
+    "top": "yellow",
+    "bottom": "green",
+    "extras": [
+     "bindi",
+     "jasmine"
+    ]
+   },
+   "accessory": "none",
+   "acc_color": "#4e342e",
+   "palette": "-",
+   "voice": [
+    1.28,
+    1.07
+   ],
+   "name_col": "#90caf9",
+   "code": "A"
+  },
+  {
+   "name": "കുട്ടൻ",
+   "name_en": "Kuttan",
+   "species": "human",
+   "personality": "Excited, funny and always in a hurry. He wants to carry all his toys everywhere.",
+   "talent": "Making everyone laugh with silly songs and dances",
+   "look": {
+    "age": "child",
+    "gender": "male",
+    "skin": "brown",
+    "hair": "curly",
+    "hair_color": "black",
+    "outfit": "shirt_pants",
+    "top": "orange",
+    "bottom": "navy",
+    "extras": [
+     "cap"
+    ]
+   },
+   "accessory": "none",
+   "acc_color": "#4e342e",
+   "palette": "-",
+   "voice": [
+    1.18,
+    1.05
+   ],
+   "name_col": "#a5d6a7",
+   "code": "K"
+  },
+  {
+   "name": "അപ്പൂപ്പൻ",
+   "name_en": "Appooppan",
+   "species": "human",
+   "personality": "Calm, kind and full of old travel stories. He never shouts and always has a smile.",
+   "talent": "Telling wonderful stories and solving problems with simple ideas",
+   "look": {
+    "age": "elder",
+    "gender": "male",
+    "skin": "brown",
+    "hair": "bald",
+    "hair_color": "white",
+    "outfit": "mundu_shirt",
+    "top": "white",
+    "bottom": "cream",
+    "extras": [
+     "glasses",
+     "mustache",
+     "wrinkles",
+     "stick"
+    ]
+   },
+   "accessory": "glasses",
+   "acc_color": "#4e342e",
+   "palette": "-",
+   "voice": [
+    0.76,
+    0.86
+   ],
+   "name_col": "#dce775",
+   "code": "B"
+  },
+  {
+   "name": "കുഞ്ഞാന",
+   "name_en": "Kunjaana",
+   "species": "elephant",
+   "personality": "Big, gentle and a bit clumsy. Easily gets shy but loves helping friends.",
+   "talent": "Lifting heavy bags with her trunk and spraying water to cool everyone",
+   "palette": "lilac",
+   "accessory": "bow",
+   "acc_color": "#ec407a",
+   "voice": [
+    0.8,
+    0.95
+   ],
+   "name_col": "#ffcc80",
+   "code": "C"
+  },
+  {
+   "name": "പച്ചു",
+   "name_en": "Pachu",
+   "species": "parrot",
+   "personality": "Chatty and proud, thinks he knows every road, but sometimes gets mixed up.",
+   "talent": "Flying high to see far away and singing travel songs",
+   "palette": "green",
+   "accessory": "cap",
+   "acc_color": "#fb8c00",
+   "voice": [
+    1.32,
+    1.05
+   ],
+   "name_col": "#f48fb1",
+   "code": "P"
+  },
+  {
+   "name": "ചിന്നു",
+   "name_en": "Chinnu",
+   "species": "squirrel",
+   "personality": "Quick, curious and easily distracted by shiny things and snacks.",
+   "talent": "Climbing fast and finding lost things in no time",
+   "palette": "brown",
+   "accessory": "flower",
+   "acc_color": "#8e24aa",
+   "voice": [
+    1.18,
+    1.1
+   ],
+   "name_col": "#ce93d8",
+   "code": "D"
+  }
+ ],
+ "episodes": [
+  {
+   "title": "കുട്ടന്റെ വലിയ ബാഗ്",
+   "en": "Kuttan's Giant Bag",
+   "location": "Courtyard of Appooppan's tiled-roof house in Kottayam on a sunny morning",
+   "scene": "home|morning|sunny",
+   "cast": "AKBCPD",
+   "moral": "യാത്രയിൽ ശരിക്കും വേണ്ടത് മാത്രം കൊണ്ടുപോയാൽ യാത്ര സന്തോഷമാകും.",
+   "moral_en": "Carry only what you really need, and the trip becomes a happy one.",
+   "summary": "Kuttan packs a bag so big he cannot lift it, Kunjaana tumbles trying to help, and Appooppan's simple idea of taking only one needed thing sends everyone happily off to the village fair.",
+   "lines": [
+    [
+     "A",
+     "കുട്ടാ, വേഗം വാ! ഇന്ന് നമ്മൾ അടുത്ത ഗ്രാമത്തിലെ ഉത്സവത്തിന് പോകുകയാണ്!",
+     {
+      "a": {
+       "A": "wave, happy@1.0"
+      }
+     }
+    ],
+    [
+     "K",
+     "ഞാൻ റെഡി, അമ്മൂ! എന്റെ ബാഗ് നോക്ക്, എല്ലാം ഇതിലുണ്ട്!",
+     {
+      "p": "basket",
+      "a": {
+       "K": "jump, point@1.0"
+      }
+     }
+    ],
+    [
+     "D",
+     "അയ്യോ! പന്ത്, ചെണ്ട, കളിപ്പാട്ടങ്ങൾ, പിന്നെ ഒരു തലയിണയും!",
+     {
+      "a": {
+       "D": "surprised, point@1.0"
+      }
+     }
+    ],
+    [
+     "P",
+     "ഹഹ! കുട്ടന്റെ ബാഗ് കുട്ടനെക്കാൾ വലുതാണല്ലോ!",
+     {
+      "a": {
+       "P": "laugh@1.0"
+      }
+     }
+    ],
+    [
+     "K",
+     "ഞാൻ ഇത് പൊക്കാം... ഹും... ഹും... പറ്റുന്നില്ലല്ലോ!",
+     {
+      "a": {
+       "K": "shake, sad@1.0"
+      }
+     }
+    ],
+    [
+     "C",
+     "പേടിക്കണ്ട കുട്ടാ. എന്റെ തുമ്പിക്കൈ കൊണ്ട് ഞാൻ എടുക്കാം.",
+     {
+      "a": {
+       "C": "walk 0.59, nod@2.0"
+      }
+     }
+    ],
+    [
+     "A",
+     "പതുക്കെ, കുഞ്ഞാനേ! ബാഗ് വളരെ ഭാരമാണ്!",
+     {
+      "a": {
+       "A": "scared"
+      }
+     }
+    ],
+    [
+     "C",
+     "അയ്യോ! ധും! ഞാൻ മുറ്റത്ത് ഉരുണ്ടു വീണുപോയി!",
+     {
+      "a": {
+       "C": "surprised, sad@1.0"
+      }
+     }
+    ],
+    [
+     "K",
+     "ഹഹഹ! കുഞ്ഞാന വീണപ്പോൾ ഓടുകൾ വരെ കുലുങ്ങി!",
+     {
+      "a": {
+       "K": "laugh",
+       "C": "laugh@1.0"
+      }
+     }
+    ],
+    [
+     "B",
+     "മക്കളേ, വെയിൽ കൂടുകയാണ്. ഇത്ര വലിയ ബാഗുമായി ദൂരം നടക്കാൻ പറ്റില്ല.",
+     {
+      "a": {
+       "B": "look R, think@1.0"
+      }
+     }
+    ],
+    [
+     "B",
+     "ഓരോരുത്തരും ശരിക്കും വേണ്ട ഒരു സാധനം മാത്രം എടുക്കൂ.",
+     {
+      "a": {
+       "B": "nod, happy@1.0"
+      }
+     }
+    ],
+    [
+     "A",
+     "ഞാൻ എന്റെ ചിത്രപ്പുസ്തകം എടുക്കും. ഉത്സവം മുഴുവൻ വരയ്ക്കണം!",
+     {
+      "a": {
+       "A": "happy, hop@1.0"
+      }
+     }
+    ],
+    [
+     "K",
+     "എനിക്ക് എന്ത് വേണം? പന്തോ, ചെണ്ടയോ, തലയിണയോ?",
+     {
+      "a": {
+       "K": "think"
+      }
+     }
+    ],
+    [
+     "C",
+     "കുട്ടാ, ഈ നല്ല വെയിലത്ത് ദാഹിക്കും. വെള്ളം വേണ്ടേ?",
+     {
+      "a": {
+       "C": "nod@2.0"
+      }
+     }
+    ],
+    [
+     "K",
+     "ശരിയാ! എന്റെ ചെറിയ വെള്ളക്കുപ്പിയും ഈ കുഞ്ഞു പാവയും മാത്രം മതി!",
+     {
+      "p": "-",
+      "a": {
+       "K": "happy, jump@1.0",
+       "D": "hop"
+      }
+     }
+    ],
+    [
+     "K",
+     "നോക്ക്, ഇപ്പോ എനിക്ക് ഓടാം! ഞാനാ ആദ്യം ഗേറ്റിൽ എത്തുന്നത്!",
+     {
+      "a": {
+       "K": "exit R",
+       "P": "fly 0.78 220",
+       "A": "laugh",
+       "B": "happy",
+       "C": "dance"
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "title": "മഴയത്തൊരു യാത്ര",
+   "en": "A Trip in the Rain",
+   "location": "Front veranda and courtyard of Appooppan's house in Kuttanad",
+   "scene": "home|evening|cloudy",
+   "cast": "AKBCPD",
+   "moral": "സന്തോഷമുള്ള മനസ്സുണ്ടെങ്കിൽ എവിടെയിരുന്നും നല്ല യാത്ര പോകാം.",
+   "moral_en": "With a happy heart and good friends, you can have a wonderful trip anywhere.",
+   "summary": "When heavy rain cancels their beach trip, Appooppan turns the veranda into a pretend boat and the friends have the best trip ever without leaving home.",
+   "lines": [
+    [
+     "A",
+     "എല്ലാം റെഡി! തൊപ്പി, കുപ്പി, ചിത്രപ്പുസ്തകം. ഇന്ന് നമ്മൾ കടപ്പുറത്ത് പോകും!",
+     {
+      "p": "basket",
+      "a": {
+       "A": "happy, hop@1.0",
+       "K": "jump"
+      }
+     }
+    ],
+    [
+     "K",
+     "അയ്യോ, നോക്ക്! ആകാശം കറുത്തു. വലിയ മഴ വരുന്നു!",
+     {
+      "s": "home|evening|rainy",
+      "a": {
+       "K": "surprised, point@1.0",
+       "*": "look R"
+      }
+     }
+    ],
+    [
+     "B",
+     "മഴ നന്നായി പെയ്യുന്നു മക്കളേ. ഇന്ന് കടപ്പുറത്ത് പോകാൻ പറ്റില്ല.",
+     {
+      "a": {
+       "B": "shake",
+       "A": "sad@1.0"
+      }
+     }
+    ],
+    [
+     "A",
+     "എന്റെ ലിസ്റ്റ് മുഴുവൻ വെറുതെയായി. എനിക്ക് വല്ലാത്ത സങ്കടം.",
+     {
+      "a": {
+       "A": "cry",
+       "K": "sad"
+      }
+     }
+    ],
+    [
+     "D",
+     "എനിക്ക് മണലിലെ തിളങ്ങുന്ന ചിപ്പി കാണണമായിരുന്നു. ഞാൻ വാലിൽ മുഖം ഒളിപ്പിക്കുന്നു.",
+     {
+      "a": {
+       "D": "sad",
+       "C": "sad@1.0"
+      }
+     }
+    ],
+    [
+     "B",
+     "ഹഹ, വിഷമിക്കേണ്ട. നമുക്ക് വീട്ടിൽ നിന്ന് ഇറങ്ങാതെ ഒരു യാത്ര പോകാം!",
+     {
+      "a": {
+       "B": "laugh, nod@1.0",
+       "*": "look B"
+      }
+     }
+    ],
+    [
+     "K",
+     "വീട്ടിൽ ഇരുന്ന് യാത്രയോ? അതെങ്ങനെ അപ്പൂപ്പാ?",
+     {
+      "a": {
+       "K": "think",
+       "A": "surprised"
+      }
+     }
+    ],
+    [
+     "B",
+     "ഈ കസേരകൾ വരിയായി നിരത്തിയാൽ ഇത് നമ്മുടെ വള്ളം. ഈ കോലാണ് തുഴ!",
+     {
+      "a": {
+       "B": "point, happy@2.0",
+       "K": "jump@1.0"
+      }
+     }
+    ],
+    [
+     "C",
+     "ഞാൻ ഈ കൊട്ട തുമ്പിക്കൈയിൽ എടുത്ത് വള്ളത്തിൽ വെക്കാം.",
+     {
+      "a": {
+       "C": "happy"
+      },
+      "pm": "carry C"
+     }
+    ],
+    [
+     "P",
+     "എല്ലാവരും കയറൂ! ഞാൻ വള്ളപ്പാട്ട് പാടാം. തിത്തിത്താരാ തിത്തിത്തെയ്!",
+     {
+      "a": {
+       "P": "fly 0.78 120, dance@2.0",
+       "K": "dance@1.0"
+      }
+     }
+    ],
+    [
+     "C",
+     "ഇതാ കടലിലെ തിരയുടെ തുള്ളികൾ! ശൂ ശൂ, പതുക്കെ!",
+     {
+      "a": {
+       "C": "kick, laugh@1.0",
+       "D": "surprised@1.0"
+      }
+     }
+    ],
+    [
+     "D",
+     "ഹിഹി, എന്റെ മൂക്കിൽ വെള്ളം! ശരിക്കും കടലിൽ പോലെ!",
+     {
+      "a": {
+       "D": "laugh, hop@1.0"
+      }
+     }
+    ],
+    [
+     "B",
+     "പണ്ട് ഞാനും ഒരു വള്ളത്തിൽ പോയി. വലിയൊരു മീൻ ചാടി എന്റെ തൊപ്പി കൊണ്ടുപോയി!",
+     {
+      "a": {
+       "B": "laugh",
+       "*": "laugh@2.0"
+      }
+     }
+    ],
+    [
+     "A",
+     "അയ്യോ, തൊപ്പിയിട്ട മീൻ! ഞാൻ ഇപ്പോൾ തന്നെ അത് വരയ്ക്കും.",
+     {
+      "a": {
+       "A": "laugh, happy@1.0"
+      }
+     }
+    ],
+    [
+     "K",
+     "ഈ മഴയത്തെ വള്ളയാത്രയാണ് ഏറ്റവും നല്ല യാത്ര!",
+     {
+      "a": {
+       "K": "dance",
+       "P": "land"
+      }
+     }
+    ],
+    [
+     "X",
+     "അതെ! തിത്തിത്താരാ തിത്തിത്തെയ്!",
+     {
+      "a": {
+       "*": "dance, happy@1.0"
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "title": "ചിന്നു എവിടെ?",
+   "en": "Where Is Chinnu?",
+   "location": "Garden and gate of Ammu's house in Thrissur",
+   "scene": "home|morning|windy",
+   "cast": "AKBCP",
+   "moral": "കൂട്ടുകാരോട് പറയാതെ ഒരിക്കലും ഒറ്റയ്ക്ക് പോകരുത്.",
+   "moral_en": "Never wander off without telling your friends.",
+   "summary": "On a windy morning in Thrissur, the friends find Chinnu missing before the temple festival, spot her munching a mango up the tree, and learn to hold hands in pairs and count each other before every trip.",
+   "lines": [
+    [
+     "A",
+     "എല്ലാവരും ഗേറ്റിനടുത്ത് വരിയായി നിൽക്കൂ! നമുക്ക് തൃശ്ശൂരിലെ അമ്പലത്തിൽ ഉത്സവത്തിന് പോകാം!",
+     {
+      "a": {
+       "A": "wave, point@2.0"
+      }
+     }
+    ],
+    [
+     "K",
+     "ഹായ്! ആനയും ചെണ്ടമേളവും കാണാം! ഡും ഡും ഡും!",
+     {
+      "a": {
+       "K": "dance"
+      }
+     }
+    ],
+    [
+     "A",
+     "ഞാൻ എണ്ണട്ടെ. ഒന്ന്, രണ്ട്, മൂന്ന്, നാല്, അഞ്ച്... അയ്യോ, അഞ്ചു പേരേ ഉള്ളൂ!",
+     {
+      "a": {
+       "A": "point, surprised@3.0"
+      }
+     }
+    ],
+    [
+     "C",
+     "ചിന്നു എവിടെ? ചിന്നുവിനെ കാണാനില്ലല്ലോ!",
+     {
+      "a": {
+       "C": "scared, look R@1.0"
+      }
+     }
+    ],
+    [
+     "B",
+     "പേടിക്കേണ്ട മക്കളേ. നമുക്ക് ഈ തൊടിയിൽ പതുക്കെ തിരയാം.",
+     {
+      "a": {
+       "B": "nod"
+      }
+     }
+    ],
+    [
+     "K",
+     "ചിന്നൂ! ചിന്നൂ! പൂച്ചട്ടിയുടെ പിന്നിലും ഇല്ലല്ലോ!",
+     {
+      "a": {
+       "K": "run 0.31, look L@2.0"
+      }
+     }
+    ],
+    [
+     "P",
+     "ഞാൻ ഉയരെ പറന്ന് നോക്കാം! മുകളിൽ നിന്ന് എനിക്ക് എല്ലാം കാണാം!",
+     {
+      "a": {
+       "P": "fly 0.8 220"
+      }
+     }
+    ],
+    [
+     "P",
+     "അയ്യോ, ഈ കാറ്റ് എന്നെ തള്ളുന്നു! മരത്തിലെ ഇലകളെല്ലാം ആടുന്നു!",
+     {
+      "a": {
+       "P": "fly 0.78 200, surprised@1.0"
+      }
+     }
+    ],
+    [
+     "P",
+     "അതാ! മാവിന്റെ കൊമ്പിൽ ഒരു വാൽ ആടുന്നു! അത് ചിന്നു തന്നെ!",
+     {
+      "a": {
+       "P": "point, land@2.0"
+      }
+     }
+    ],
+    [
+     "D",
+     "ഹായ് കൂട്ടുകാരേ! വഴിയിൽ നല്ലൊരു മാമ്പഴം കണ്ടു. നല്ല മധുരം!",
+     {
+      "c": "AKBCPD",
+      "p": "mango",
+      "a": {
+       "D": "enter R, happy@2.0"
+      }
+     }
+    ],
+    [
+     "A",
+     "ചിന്നൂ, ഞങ്ങൾ എത്ര പേടിച്ചു! ഒന്നും പറയാതെ പോയല്ലോ.",
+     {
+      "a": {
+       "A": "sad"
+      }
+     }
+    ],
+    [
+     "D",
+     "അയ്യോ, സോറി! കാറ്റിൽ മാമ്പഴം ആടുന്നത് കണ്ടപ്പോൾ ഞാൻ എല്ലാം മറന്നുപോയി.",
+     {
+      "a": {
+       "D": "sad"
+      }
+     }
+    ],
+    [
+     "B",
+     "ഒരു ചെറിയ വഴിയുണ്ട്. രണ്ടു പേർ വീതം കൈ പിടിക്കാം. പോകും മുൻപ് കൂട്ടുകാരനെ എണ്ണാം.",
+     {
+      "a": {
+       "B": "think, nod@2.0"
+      }
+     }
+    ],
+    [
+     "B",
+     "എന്റെ ചെറുപ്പത്തിൽ പൂരത്തിന് പോകുമ്പോൾ ഞങ്ങളും ഇങ്ങനെയാ ചെയ്തിരുന്നത്.",
+     {
+      "a": {
+       "B": "happy"
+      }
+     }
+    ],
+    [
+     "D",
+     "ഞാൻ കുഞ്ഞാനയുടെ കൂട്ട്! എവിടെ പോയാലും ആദ്യം കുഞ്ഞാനയോട് പറയും!",
+     {
+      "a": {
+       "D": "hop",
+       "C": "happy@1.0"
+      }
+     }
+    ],
+    [
+     "X",
+     "ആറു പേരും ഉണ്ട്! വാ, ഉത്സവത്തിന് പോകാം!",
+     {
+      "p": "-",
+      "a": {
+       "*": "hop",
+       "K": "dance"
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "title": "പച്ചുവിന്റെ ഭൂപടം",
+   "en": "Pachu's Map",
+   "location": "Backyard and well of Appooppan's house in Palakkad",
+   "scene": "home|day|cloudy",
+   "cast": "AKBCPD",
+   "moral": "ഒരുമിച്ച് ചെയ്താൽ എല്ലാം എളുപ്പമാകും.",
+   "moral_en": "When we work together, everything becomes easier.",
+   "summary": "Proud Pachu reads Appooppan's treasure map upside down and leads everyone to the cowshed, until he says sorry and asks Ammu for help, and together they find the banana chips by the well before the rain.",
+   "lines": [
+    [
+     "B",
+     "കുട്ടികളേ, മാനം മൂടിക്കെട്ടിയിരിക്കുന്നു. മഴ വരും മുമ്പ് ഒരു നിധിയാത്ര പോകാമോ?",
+     {
+      "a": {
+       "B": "wave"
+      }
+     }
+    ],
+    [
+     "A",
+     "നിധിയാത്രയോ! അപ്പൂപ്പാ, എന്താണ് ആ നിധി?",
+     {
+      "a": {
+       "A": "jump",
+       "K": "hop"
+      }
+     }
+    ],
+    [
+     "B",
+     "ഒരു കൊട്ട നിറയെ കായവറുത്തത്! ഞാൻ ഒളിപ്പിച്ചു വെച്ചു. ഇതാ ഒരു കുഞ്ഞു ഭൂപടം.",
+     {
+      "a": {
+       "B": "happy"
+      }
+     }
+    ],
+    [
+     "P",
+     "തരൂ തരൂ! എനിക്ക് എല്ലാ വഴിയും അറിയാം. എല്ലാവരും എന്റെ പിന്നാലെ വരൂ!",
+     {
+      "a": {
+       "P": "land@2.0"
+      }
+     }
+    ],
+    [
+     "D",
+     "പച്ചൂ, നീ ഭൂപടം തലകീഴായിട്ടാണോ പിടിച്ചിരിക്കുന്നത്?",
+     {
+      "a": {
+       "D": "look P, think@1.0"
+      }
+     }
+    ],
+    [
+     "P",
+     "ഹേയ്, ഇങ്ങനെയാണ് ശരി! ദാ, ആ വഴി പോകാം!",
+     {
+      "a": {
+       "P": "point",
+       "K": "walk 0.3"
+      }
+     }
+    ],
+    [
+     "A",
+     "അയ്യോ പച്ചൂ, ഇത് പശുത്തൊഴുത്താണല്ലോ! ലക്ഷ്മിപ്പശു നമ്മളെ നോക്കി അമ്പേ എന്ന് വിളിക്കുന്നു!",
+     {
+      "a": {
+       "A": "surprised"
+      }
+     }
+    ],
+    [
+     "K",
+     "എത്ര ദൂരം നടന്നു! എന്റെ കുഞ്ഞിക്കാലുകൾ തളർന്നു പോയി.",
+     {
+      "a": {
+       "K": "sad"
+      }
+     }
+    ],
+    [
+     "C",
+     "അയ്യോ! ഞാൻ രണ്ട് തെങ്ങുകളുടെ ഇടയിൽ കുടുങ്ങിപ്പോയി!",
+     {
+      "a": {
+       "C": "scared, shake@1.0"
+      }
+     }
+    ],
+    [
+     "X",
+     "ഹഹഹ! കുഞ്ഞാനേ, പതുക്കെ പിന്നോട്ട് നീങ്ങൂ!",
+     {
+      "a": {
+       "*": "laugh",
+       "C": "laugh, happy@2.0"
+      }
+     }
+    ],
+    [
+     "P",
+     "ക്ഷമിക്കണം കൂട്ടുകാരേ, എനിക്ക് വഴി തെറ്റിപ്പോയി. അമ്മൂ, ഭൂപടം വായിക്കാൻ സഹായിക്കാമോ?",
+     {
+      "a": {
+       "P": "sad, look A@1.0"
+      }
+     }
+    ],
+    [
+     "A",
+     "തീർച്ചയായും! നോക്ക്, ഇത് കിണറിന്റെ ചിത്രമാണ്. ചിന്നൂ, ഓടിച്ചെന്ന് കിണറിനടുത്ത് നോക്കൂ!",
+     {
+      "a": {
+       "A": "happy, point@1.0"
+      }
+     }
+    ],
+    [
+     "D",
+     "കിട്ടിപ്പോയി! കിണറിന്റെ അരികിൽ, വാഴയിലയ്ക്കടിയിൽ ഒരു കൊട്ട!",
+     {
+      "p": "basket",
+      "a": {
+       "D": "run 0.89, jump@1.0"
+      }
+     }
+    ],
+    [
+     "K",
+     "ഹായ് കായവറുത്തത്! എന്റെ ക്ഷീണം ഒക്കെ പറന്നു പോയി! കുഞ്ഞാനേ, കൊട്ട എടുക്കാമോ?",
+     {
+      "a": {
+       "K": "dance",
+       "C": "happy"
+      },
+      "pm": "carry C"
+     }
+    ],
+    [
+     "B",
+     "മേഘം ഇരുളുന്നു, മഴ ഇപ്പോൾ വരും. വരൂ, ഉമ്മറത്തിരുന്ന് എല്ലാവർക്കും പങ്കിട്ട് കഴിക്കാം.",
+     {
+      "a": {
+       "B": "happy, walk 0.41@1.0"
+      }
+     }
+    ],
+    [
+     "X",
+     "ഹായ്! കറുമുറു കറുമുറു കായവറുത്തത്!",
+     {
+      "a": {
+       "*": "happy",
+       "K": "dance"
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "title": "യാത്രയുടെ സമ്മാനം",
+   "en": "The Gift From the Trip",
+   "location": "Courtyard of Appooppan's house in Alappuzha",
+   "scene": "home|evening|sunny",
+   "cast": "AKBCPD",
+   "moral": "യാത്രയിലെ സന്തോഷ ഓർമ്മകളാണ് ഏറ്റവും നല്ല സമ്മാനം.",
+   "moral_en": "The happy memories of a trip are the best gift of all.",
+   "summary": "Back home from the hills, the friends show their little gifts, and Ammu, sad that she forgot one for Appooppan, gives him her drawing book of their whole journey together.",
+   "lines": [
+    [
+     "K",
+     "ഹായ്! അപ്പൂപ്പന്റെ വീട്ടുമുറ്റത്ത് തിരിച്ചെത്തി! ആലപ്പുഴയിലെ ഈ സന്ധ്യാവെയിൽ എത്ര സുന്ദരം!",
+     {
+      "a": {
+       "K": "jump",
+       "*": "happy"
+      }
+     }
+    ],
+    [
+     "C",
+     "എല്ലാ ബാഗും ഞാൻ തുമ്പിക്കൈയിൽ മലയിൽ നിന്ന് ചുമന്നു കൊണ്ടുവന്നു. ഇനി ഒന്ന് വിശ്രമിക്കട്ടെ.",
+     {
+      "a": {
+       "C": "happy, nod@1.0"
+      }
+     }
+    ],
+    [
+     "K",
+     "അപ്പൂപ്പാ, നോക്കൂ! മൂന്നാറിലെ മലയിൽ നിന്ന് കിട്ടിയ തിളങ്ങുന്ന കല്ല്!",
+     {
+      "a": {
+       "K": "point, hop@1.0"
+      }
+     }
+    ],
+    [
+     "D",
+     "എനിക്ക് ഒരു ചുവന്ന ഇല കിട്ടി! ഈ വെയിലത്ത് അത് സ്വർണ്ണം പോലെ തിളങ്ങുന്നു!",
+     {
+      "a": {
+       "D": "hop, happy@1.0"
+      }
+     }
+    ],
+    [
+     "P",
+     "എന്റെ സമ്മാനം ഒരു നീല തൂവൽ! പേടിക്കേണ്ട, ഇത് എന്റെ സ്വന്തം തൂവൽ അല്ല!",
+     {
+      "a": {
+       "P": "land@2.0",
+       "K": "laugh@1.0"
+      }
+     }
+    ],
+    [
+     "B",
+     "ആഹാ! എല്ലാം നല്ല സമ്മാനങ്ങൾ. അമ്മു മോളേ, നീ എന്താ കൊണ്ടുവന്നത്?",
+     {
+      "a": {
+       "B": "happy, look A@1.0"
+      }
+     }
+    ],
+    [
+     "A",
+     "അയ്യോ! ഞാൻ എല്ലാത്തിനും ലിസ്റ്റ് എഴുതി. പക്ഷേ അപ്പൂപ്പന് സമ്മാനം മാത്രം മറന്നുപോയി!",
+     {
+      "a": {
+       "A": "surprised, sad@2.0"
+      }
+     }
+    ],
+    [
+     "K",
+     "വിഷമിക്കേണ്ട അമ്മൂ, എന്റെ കല്ലിന്റെ പകുതി തരാം! അയ്യോ, കല്ല് പകുതിയാക്കാൻ പറ്റില്ലല്ലോ!",
+     {
+      "a": {
+       "K": "think, laugh@2.0"
+      }
+     }
+    ],
+    [
+     "C",
+     "സൂര്യൻ താഴുന്നതുപോലെ അമ്മുവിന്റെ മുഖവും വാടിപ്പോയല്ലോ. സങ്കടപ്പെടല്ലേ അമ്മൂ.",
+     {
+      "a": {
+       "C": "sad, look A@1.0"
+      }
+     }
+    ],
+    [
+     "D",
+     "അമ്മൂ, നിന്റെ ബാഗിൽ എന്തോ ഒന്ന് പുറത്തേക്ക് നോക്കുന്നു! ഞാൻ എടുത്തു തരാം!",
+     {
+      "p": "book",
+      "a": {
+       "D": "run 0.88, point@2.0"
+      }
+     }
+    ],
+    [
+     "A",
+     "എന്റെ ചിത്രപ്പുസ്തകം! ഇതിൽ നമ്മൾ പോയ എല്ലാ സ്ഥലങ്ങളും ഞാൻ വരച്ചിട്ടുണ്ട്!",
+     {
+      "a": {
+       "A": "surprised, jump@1.0"
+      }
+     }
+    ],
+    [
+     "A",
+     "നോക്കൂ അപ്പൂപ്പാ, മഴയത്തെ യാത്ര, ചിന്നു ഒളിച്ചത്, പച്ചുവിന്റെ മാപ്പ്. എല്ലാത്തിലും നമ്മൾ ആറുപേരും!",
+     {
+      "a": {
+       "A": "happy, point@2.0"
+      },
+      "pm": "carry B"
+     }
+    ],
+    [
+     "P",
+     "ഹഹ! ഇതാ ഞാൻ, മാപ്പും പിടിച്ച് വഴി തെറ്റി പറക്കുന്നു! എത്ര രസം!",
+     {
+      "a": {
+       "P": "laugh, hop@1.0"
+      }
+     }
+    ],
+    [
+     "B",
+     "എന്റെ പൊന്നുമോളേ! ഈ സന്തോഷ ഓർമ്മകളാണ് ഏതു യാത്രയിലെയും ഏറ്റവും നല്ല സമ്മാനം.",
+     {
+      "a": {
+       "B": "happy, nod@2.0",
+       "A": "happy"
+      }
+     }
+    ],
+    [
+     "K",
+     "എങ്കിൽ നമുക്ക് പാട്ടുപാടി ആഘോഷിക്കാം! നോക്കൂ, ചുവന്ന സൂര്യനും നമ്മളെ നോക്കി ചിരിക്കുന്നു!",
+     {
+      "a": {
+       "K": "dance",
+       "C": "happy@1.0"
+      }
+     }
+    ],
+    [
+     "X",
+     "യാത്രക്കൂട്ടം, സന്തോഷക്കൂട്ടം!",
+     {
+      "a": {
+       "*": "dance"
+      }
+     }
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "voices": "gtts",
+  "ambience": true
+ },
+ "style": {
+  "subtitles": false,
+  "narrator": false,
+  "moral": true
+ }
+}
